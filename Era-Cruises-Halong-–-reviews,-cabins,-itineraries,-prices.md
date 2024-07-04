@@ -190,6 +190,6 @@ Regardless of the option you choose, it’s recommended to coordinate the transf
 
 Additionally, some cruise packages may include round-trip transportation from Hanoi or other nearby cities, so be sure to check with the cruise company about any included transfer options.
 
-BOOK NOW:
+BEST PRICE FROM AGODA:
 
 [Era Cruises Halong, Hạ Long, Vietnam](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1745049&hl=en-us&hid=5837303) 
