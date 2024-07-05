@@ -160,3 +160,5 @@ The Alova Cruises Boutique aims to provide a range of accommodation options to c
 Regardless of the room category, all guests can enjoy the stunning views of Halong Bay’s iconic karst landscapes from the comfort of their accommodations.
 
 [BEST PRICE ON AGODA.COM](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1745049&hl=en-us&hid=37181266)
+
+![Alova Cruises Boutique – 4 star – reviews, cabins, itineraries, prices](https://halongbaycruises.co.uk/wp-content/uploads/2024/01/alova-cruises-halong-bay-0062.jpg)
