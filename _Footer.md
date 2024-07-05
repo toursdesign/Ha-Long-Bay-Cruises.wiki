@@ -1,1 +1,0 @@
-![Era Cruises Halong – reviews, cabins, itineraries, prices](https://pix8.agoda.net/hotelImages/5837303/-1/927262d4ca005681c117d6f53746b623.jpg?ce=0&s=1024x)
